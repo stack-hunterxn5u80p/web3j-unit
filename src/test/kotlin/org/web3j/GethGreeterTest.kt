@@ -20,11 +20,10 @@ import org.web3j.protocol.Web3j
 import org.web3j.protocol.core.DefaultBlockParameterName
 import org.web3j.tx.TransactionManager
 import org.web3j.tx.gas.ContractGasProvider
-
+@Disabled
 @EVMTest(NodeType.GETH)
 class GethGreeterTest {
 
-    @Disabled
     @Test
     fun greeterDeploys(
         web3j: Web3j,
